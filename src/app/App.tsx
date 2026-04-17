@@ -1,11 +1,13 @@
-import { RouterProvider } from "react-router";
-import { CartProvider } from "./context/CartContext";
-import { router } from "./routes";
+import { RouterProvider } from 'react-router';
+import { AppProvider } from './context/AppContext';
+import { router } from './routes';
+import { Toaster } from './components/ui/sonner';
 
 export default function App() {
   return (
-    <CartProvider>
+    <AppProvider>
       <RouterProvider router={router} />
-    </CartProvider>
+      <Toaster position="top-right" />
+    </AppProvider>
   );
 }

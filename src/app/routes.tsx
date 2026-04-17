@@ -1,27 +1,26 @@
-import { createBrowserRouter } from "react-router";
-import { Layout } from "./components/Layout";
-import { Home } from "./pages/Home";
-import { Products } from "./pages/Products";
-import { ProductDetail } from "./pages/ProductDetail";
-import { Cart } from "./pages/Cart";
-import { Checkout } from "./pages/Checkout";
-import { OrderSuccess } from "./pages/OrderSuccess";
-import { About } from "./pages/About";
-import { Contact } from "./pages/Contact";
+import { createBrowserRouter } from 'react-router';
+import { Layout } from './components/Layout';
+import { HomePage } from './pages/HomePage';
+import { ProductDetailPage } from './pages/ProductDetailPage';
+import { CheckoutPage } from './pages/CheckoutPage';
+import { DashboardPage } from './pages/DashboardPage';
+import { AboutPage } from './pages/AboutPage';
+import { CategoriesPage } from './pages/CategoriesPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 
 export const router = createBrowserRouter([
   {
-    path: "/",
+    path: '/',
     Component: Layout,
     children: [
-      { index: true, Component: Home },
-      { path: "products", Component: Products },
-      { path: "product/:id", Component: ProductDetail },
-      { path: "cart", Component: Cart },
-      { path: "checkout", Component: Checkout },
-      { path: "order-success", Component: OrderSuccess },
-      { path: "about", Component: About },
-      { path: "contact", Component: Contact },
+      { index: true, Component: HomePage },
+      { path: 'product/:id', Component: ProductDetailPage },
+      { path: 'checkout', Component: CheckoutPage },
+      { path: 'dashboard', Component: DashboardPage },
+      { path: 'about', Component: AboutPage },
+      { path: 'categories', Component: CategoriesPage },
+      { path: 'category/:slug', Component: CategoriesPage },
+      { path: '*', Component: NotFoundPage },
     ],
   },
 ]);

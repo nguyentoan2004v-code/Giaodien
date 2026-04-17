@@ -1,7 +1,7 @@
 
-  # E-commerce Flower Website Design
+  # E-commerce Website Design
 
-  This is a code bundle for E-commerce Flower Website Design. The original project is available at https://www.figma.com/design/t831rR7uEI9uT4YFdgVl34/E-commerce-Flower-Website-Design.
+  This is a code bundle for E-commerce Website Design. The original project is available at https://www.figma.com/design/tVu83rqGTczbdDyG6kY0yE/E-commerce-Website-Design.
 
   ## Running the code
 
